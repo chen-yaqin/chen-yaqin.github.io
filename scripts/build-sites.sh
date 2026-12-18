@@ -13,9 +13,11 @@ for file in index.html 404.html feed.xml robots.txt sitemap.xml; do
   cp "$project_dir/$file" "$client_dir/$file"
 done
 
-for directory in assets images files experiences publications projects notes misc sitemap; do
+for directory in assets images files experiences publications notes sitemap; do
   cp -R "$project_dir/$directory" "$client_dir/$directory"
 done
+
+node "$project_dir/scripts/stamp-last-updated.mjs" "$client_dir"
 
 # Sites limits individual static assets to 25 MiB. Keep the source paper at its
 # original quality and optimize only the generated deployment copy.

@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-<loc>/misc/</loc>
-</url>
-<url>
 <loc>/portfolio/portfolio-1/</loc>
 </url>
 <url>
@@ -28,19 +25,6 @@
 <url>
 <loc>/posts/2012/08/blog-post-4/</loc>
 <lastmod>2199-01-01T00:00:00+00:00</lastmod>
-</url>
-<url>
-<loc>/projects/EventSim/</loc>
-</url>
-<url>
-<loc>/projects/martial_arts/</loc>
-</url>
-<url>
-<loc>/projects/robust/</loc>
-</url>
-<url>
-<loc>/publications/2024-02-17-paper-title-number-4/</loc>
-<lastmod>2025-01-31T00:00:00+00:00</lastmod>
 </url>
 <url>
 <loc>/publications/BIEL/</loc>
@@ -93,9 +77,6 @@
 <loc>/markdown/</loc>
 </url>
 <url>
-<loc>/misc/</loc>
-</url>
-<url>
 <loc>/non-menu-page/</loc>
 </url>
 <url>
@@ -103,9 +84,6 @@
 </url>
 <url>
 <loc>/portfolio/</loc>
-</url>
-<url>
-<loc>/projects/</loc>
 </url>
 <url>
 <loc>/publications/</loc>
@@ -138,10 +116,6 @@
 <url>
 <loc>/files/CV.pdf</loc>
 <lastmod>2025-12-01T05:57:07+00:00</lastmod>
-</url>
-<url>
-<loc>/files/MVU-AE.pdf</loc>
-<lastmod>2025-01-31T11:55:42+00:00</lastmod>
 </url>
 <url>
 <loc>/files/paper1.pdf</loc>

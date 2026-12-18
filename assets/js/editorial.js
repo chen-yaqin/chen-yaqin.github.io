@@ -20,9 +20,36 @@
     observer.observe(hiddenLinks, { attributes: true, attributeFilter: ["class"] });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initEditorialNavigation);
-  } else {
+  function initNewsScroll() {
+    var list = document.querySelector(".news-scroll > .news-list");
+    var visibleCount = 5;
+    if (!list || list.children.length <= visibleCount) return;
+
+    // Measure the first five entries again when text wraps or fonts load.
+    function updateHeight() {
+      var next = list.children[visibleCount];
+      var height = next.getBoundingClientRect().top - list.getBoundingClientRect().top;
+      list.parentElement.style.setProperty("--news-height", height + "px");
+    }
+
+    updateHeight();
+    window.addEventListener("resize", updateHeight);
+    if (window.ResizeObserver) {
+      var observer = new ResizeObserver(updateHeight);
+      for (var i = 0; i < visibleCount; i++) observer.observe(list.children[i]);
+    } else {
+      window.addEventListener("load", updateHeight);
+    }
+  }
+
+  function init() {
     initEditorialNavigation();
+    initNewsScroll();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
   }
 })();
